@@ -1,0 +1,8 @@
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/controller/CadastroServlet.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/controller/CalcularIMCServlet.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/controller/LoginServlet.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/controller/LogoutServlet.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/controller/RelatorioServlet.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/dao/HistoricoIMCDAO.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/dao/UsuarioDAO.java
+/opt/tomcat10/trabalho_pesagem/src/main/java/br/com/faculdade/imc/util/Conexao.java
