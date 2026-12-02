@@ -1,4 +1,10 @@
 # Sistema IMC — JSP + Servlet + MySQL
+Nome do partecipante:
+Diya Mustafa Mohammad Shami: RA 2501240
+Kerby Charles: RA 2500929
+Paulo Vinicius da Cruz Faria: RA 2501483
+Luiz Henrique Gonçalves da Silva: RA 2501545
+Diego Gonçalves Fernandes Faria: RA 2501113
 
 Projeto inicial para Apache Tomcat 10.1, Java 17 e MySQL.
 
