@@ -1,5 +1,5 @@
 # Sistema IMC — JSP + Servlet + MySQL
-Nome do partecipante:
+Nome dos partecipantes:
 Diya Mustafa Mohammad Shami: RA 2501240
 Kerby Charles: RA 2500929
 Paulo Vinicius da Cruz Faria: RA 2501483
